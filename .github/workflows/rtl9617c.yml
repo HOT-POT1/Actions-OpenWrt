@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 env:
-  REPO_URL: https://github.com/HOT-POT1/rtl9617c-immortalwrt
+  REPO_URL: https://github.com/crysister/rtl9617c-immortalwrt
   REPO_BRANCH: master
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: RTL9617c.config
